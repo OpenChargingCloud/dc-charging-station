@@ -5,4 +5,4 @@ easy-scpi==0.1.5
 asyncio==3.4.3
 pyvisa-py==0.7.2
 
-pytest==8.3.4
+pytest==9.0.3
